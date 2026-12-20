@@ -231,6 +231,19 @@
 
   // 1. Slot Guide removed — clean production view only
 
+  // Keep off-screen posters and artwork out of the critical loading path.
+  function loadNearby(el) {
+    if (el.dataset.poster) el.poster = el.dataset.poster;
+    if (el.dataset.near) el.src = el.dataset.near;
+  }
+  const nearby = new IntersectionObserver(entries => {
+    for (const entry of entries) if (entry.isIntersecting) {
+      loadNearby(entry.target);
+      nearby.unobserve(entry.target);
+    }
+  }, {rootMargin:'155px 0px'});
+  document.querySelectorAll('[data-near], video[data-poster]').forEach(el => nearby.observe(el));
+
   // Compact navigation, keyboard access and full-frame previews.
   const menu = document.getElementById('menu-toggle');
   const navigation = document.getElementById('navigation');
@@ -1188,7 +1201,7 @@
 
     const syncTime = () => {
       const cur = video.currentTime || 0;
-      const dur = video.duration || 0;
+      const dur = video.duration || Number(video.dataset.seconds) || 0;
       timeEl.textContent = `${formatTime(cur)} / ${formatTime(dur)}`;
       const pct = dur > 0 ? Math.min(100, Math.max(0, (cur / dur) * 100)) : 0;
       fillEl.style.width = `${pct}%`;
@@ -1215,9 +1228,14 @@
 
     const seekAt = (clientX) => {
       const rect = progressEl.getBoundingClientRect();
-      if (!rect.width || !video.duration) return;
+      if (!rect.width) return;
       const ratio = Math.min(1, Math.max(0, (clientX - rect.left) / rect.width));
-      video.currentTime = ratio * video.duration;
+      if (Number.isFinite(video.duration)) {
+        video.currentTime = ratio * video.duration;
+      } else {
+        video.dataset.seek = String(ratio);
+        if (video.preload === 'none') video.preload = 'metadata';
+      }
       syncTime();
     };
 
@@ -1265,7 +1283,13 @@
       }
     });
 
-    video.addEventListener('loadedmetadata', syncTime);
+    video.addEventListener('loadedmetadata', () => {
+      if (video.dataset.seek) {
+        video.currentTime = Number(video.dataset.seek) * video.duration;
+        delete video.dataset.seek;
+      }
+      syncTime();
+    });
     video.addEventListener('timeupdate', syncTime);
     video.addEventListener('play', syncState);
     video.addEventListener('pause', syncState);
