@@ -541,10 +541,14 @@
     suiteGallery.classList.toggle('is-aplus-1940', Boolean(suite.isAplus1940));
     suiteGallery.classList.toggle('is-bento-7', !suite.isAplusGrid && suite.images.length === 7);
     suiteGallery.classList.toggle('is-grid-3', !suite.isAplusGrid && suite.images.length === 6);
+    const grids = [suiteGallery, suiteAplusGrid].filter(Boolean);
+    for (const grid of grids) {
+      grid.querySelectorAll('img[data-near]').forEach(el => nearby.unobserve(el));
+    }
     suiteGallery.innerHTML = suite.images
       .map(
         (src, idx) =>
-          `<button type="button" class="suite-img-btn" data-zoom-src="${src}" data-idx="${idx}" aria-label="${meta.title} ${idx + 1}"><img src="${src}" alt="${meta.title} #${idx + 1}" loading="lazy" /></button>`
+          `<button type="button" class="suite-img-btn" data-zoom-src="${src}" data-idx="${idx}" aria-label="${meta.title} ${idx + 1}"><img data-near="${src}" alt="${meta.title} #${idx + 1}" loading="lazy" /></button>`
       )
       .join('');
 
@@ -555,7 +559,7 @@
         suiteAplusGrid.innerHTML = suite.aplusGrid
           .map(
             (src, idx) =>
-              `<button type="button" class="suite-img-btn" data-zoom-src="${src}" aria-label="${meta.title} A+ ${idx + 1}"><img src="${src}" alt="${meta.title} A+ #${idx + 1}" loading="lazy" /></button>`
+              `<button type="button" class="suite-img-btn" data-zoom-src="${src}" aria-label="${meta.title} A+ ${idx + 1}"><img data-near="${src}" alt="${meta.title} A+ #${idx + 1}" loading="lazy" /></button>`
           )
           .join('');
         suiteAplusGrid.hidden = false;
@@ -569,6 +573,9 @@
         suiteAplusGrid.hidden = true;
         if (suiteAplusSubhead) suiteAplusSubhead.hidden = true;
       }
+    }
+    for (const grid of grids) {
+      grid.querySelectorAll('img[data-near]').forEach(el => nearby.observe(el));
     }
   }
 
