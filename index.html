@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-type="service" data-radius="soft" data-motion>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>徐浩轩 Xu Haoxuan — 2D/3D 视觉与动态设计师</title>
+  <meta name="description" content="徐浩轩（Xu Haoxuan）个人作品集：常驻深圳的 2D/3D 设计师，专注产品建模渲染、视觉动态广告、工业外形配色与跨境电商视觉。" />
+  <meta name="theme-color" content="#faf8f3" />
+  <meta name="page-type" content="service" />
+  <meta name="site-kind" content="other" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20class%3D%22xh%22%20width%3D%2245%22%20height%3D%2226%22%20viewBox%3D%220%200%2050%2026%22%20fill%3D%22%23dd5023%22%20aria-hidden%3D%22true%22%3E%3Cpath%20d%3D%22M2%201h7.5L14%208.2%2020.2%201H28L17.6%2013l7.3%2012h-7.6l-4.6-7.5L6.4%2025H0l9.3-12Z%22%2F%3E%3Cpath%20d%3D%22M29.5%201h6.6l-1.6%209.1H41L42.6%201h6.7L45%2025h-6.7l1.6-9h-6.5l-1.6%209h-6.6Z%22%2F%3E%3C%2Fsvg%3E"/>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="assets/motion/motion.css" />
+  <script>document.documentElement.classList.add("m-enter");setTimeout(()=>document.documentElement.classList.add("m-enter-done"),700)</script>
+</head>
+<body class="is-ready">
+  <a class="skip-link" href="#main" data-i18n="skip">跳转到正文</a>
+
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="brand-mark" aria-label="徐浩轩 · 首页 / Xu Haoxuan · Home"><svg class="xh" width="45" height="26" viewBox="0 0 50 26" fill="currentColor" aria-hidden="true"><path d="M2 1h7.5L14 8.2 20.2 1H28L17.6 13l7.3 12h-7.6l-4.6-7.5L6.4 25H0l9.3-12Z"/><path d="M29.5 1h6.6l-1.6 9.1H41L42.6 1h6.7L45 25h-6.7l1.6-9h-6.5l-1.6 9h-6.6Z"/></svg>
+        <span class="slot-text" data-slot="BRAND-01" data-spec="个人品牌标识" data-i18n="brand">徐浩轩</span>
+      </a>
+
+      <nav id="navigation" class="site-nav" aria-label="Primary">
+        <a href="#work" data-i18n="navWork">精选作品</a>
+        <a href="#amazon-suites" data-i18n="navAmazon">亚马逊套图</a>
+        <a href="#dtc-storefront" data-i18n="navDtc">独立站</a>
+        <a href="#index" data-i18n="navIndex">项目索引</a>
+        <a href="#capabilities" data-i18n="navSpecs">履历与技能</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-pressed="false"
+          title="Switch language / 切换中英文"
+        >
+          <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0ZM3 12h18M12 3c-5 4.5-5 13.5 0 18 5-4.5 5-13.5 0-18Z"/></svg><span class="lang-option is-active" data-lang="zh">中</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="lang-option" data-lang="en">EN</span>
+        </button>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-controls="navigation" aria-expanded="false" aria-label="导航 / Menu"><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero hero--split hero-section" id="top" data-section="hero" data-enter aria-labelledby="designer">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="signature">
+            <p class="discipline"><svg width="23" height="23" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.2" aria-hidden="true"><path d="M12 0v24M0 12h24M3.51 3.51l16.98 16.98M3.51 20.49 20.49 3.51"/></svg>2D &amp; 3D Visual Designer<i></i>2026</p>
+            <h1 id="designer" class="hero-title" data-enter-whole data-slot="HERO-HEADLINE" data-spec="设计师署名">Xu <em>Haoxuan</em></h1>
+          </div>
+          <div class="intro">
+            <p class="hero-lead" data-i18n="heroLead" data-slot="HERO-SUB" data-spec="个人定位">我是徐浩轩，常驻深圳的视觉与动态设计师，专注三维产品渲染、社媒海报和广告动画。</p>
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-primary" data-slot="HERO-CTA-1" data-spec="主按钮"><span data-i18n="heroCta1">浏览作品</span><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18m-7-7 7 7 7-7"/></svg></a>
+              <a href="#capabilities" class="link-chevron" data-slot="HERO-CTA-2" data-spec="次按钮"><span data-i18n="heroCta2">个人履历</span><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+            </div>
+          </div>
+        </div>
+        <div class="hero-triptych" id="hero-stage" data-enter-media data-slot="HERO-MEDIA-01" data-spec="场景作品 · 点击查看完整构图">
+          <button type="button" class="triptych-frame" aria-haspopup="dialog"><img src="assets/dtc/lifestyle-1.jpg" alt="斜阳下的橘色沙发与猫" width="764" height="1024" /><span aria-hidden="true" class="enlarge"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></button>
+          <button type="button" class="triptych-frame" aria-haspopup="dialog"><img src="assets/work/case1/box-snowman.jpg" alt="戴红围巾的纸箱雪人与猫" width="768" height="1024" fetchpriority="high"/><span aria-hidden="true" class="enlarge"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></button>
+          <button type="button" class="triptych-frame" aria-haspopup="dialog"><img src="assets/work/case1/gingerbread-3.jpg" alt="雪松间的姜饼屋猫砂盆" width="768" height="1024"/><span aria-hidden="true" class="enlarge"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m4 0h6v-6"/></svg></span></button>
+        </div>
+      </div>
+    </section>
+
+    <dialog id="viewer" aria-label="作品原图 / Full image">
+      <button type="button" class="viewer-close" aria-label="关闭 / Close" autofocus><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button>
+      <img alt="" />
+      <div class="viewer-tools"><button type="button" aria-label="上一张 / Previous"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m7-7-7 7 7 7"/></svg></button><output aria-live="polite"></output><button type="button" aria-label="下一张 / Next"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7"/></svg></button></div>
+    </dialog>
+
+    <!-- Selected work -->
+    <section class="section-dark work-section" id="work" data-section="work">
+      <div class="wrap">
+        <div class="section-header-dark">
+          <div class="chapter" aria-hidden="true"><span>01</span><i></i><span>Selected work</span></div>
+          <h2 class="section-title" data-slot="WORK-TITLE" data-spec="板块标题" data-i18n="workTitle">精选作品</h2>
+          <p class="section-subtitle" data-slot="WORK-DESC" data-spec="一句话概述" data-i18n="workDesc">从一组客厅渲染，到节日海报、包装和社媒轮播。</p>
+        </div>
+
+        <!-- Primary Featured Case Study (Asymmetric 2-Column) -->
+        <article class="featured-case">
+          <div class="featured-info">
+            <div class="case-meta-line" data-slot="CASE-01-META" data-spec="类别 · 项目" data-i18n="case1Meta">PETPIVOT   /   AutoScooper 12</div>
+            <h3 class="case-title" data-slot="CASE-01-TITLE" data-spec="核心项目名称" data-i18n="case1Title">客厅里的自动猫砂盆</h3>
+            <p class="case-summary" data-slot="CASE-01-SUMMARY" data-spec="项目职责与价值 · 2–3 句" data-i18n="case1Summary">一台自动猫砂盆会占多少空间？我用沙发和壁炉作参照，再用树灯和木地板的反光，把白色机身融进圣诞夜的客厅。</p>
+
+            <dl class="case-specs">
+              <div class="spec-row">
+                <dt data-i18n="specRoleLabel">角色</dt>
+                <dd data-slot="CASE-01-ROLE" data-spec="职位名称" data-i18n="case1Role">视觉与动态设计师</dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="specDelivLabel">交付</dt>
+                <dd data-slot="CASE-01-DELIV" data-spec="交付内容" data-i18n="case1Deliv">三维渲染、场景合成、社媒海报与包装</dd>
+              </div>
+              <div class="spec-row">
+                <dt data-i18n="specToolsLabel">工具</dt>
+                <dd data-slot="CASE-01-TOOLS" data-spec="软件栈" data-i18n="case1Tools">C4D · KeyShot · Photoshop · Illustrator</dd>
+              </div>
+            </dl>
+
+            <div class="case-actions">
+              <button
+                type="button"
+                class="btn btn-dark-surface open-drawer-btn"
+                data-project="case-01"
+              >
+                <span data-i18n="inspectBtn">查看案例</span> <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="media-stage featured-visual open-drawer-btn" role="button" tabindex="0" data-project="case-01" aria-haspopup="dialog"
+            data-slot="CASE-01-MEDIA"
+            data-spec="3:4 · 节日家居场景 3D 合成渲染"
+          >
+            <img src="assets/previews/work-as12-holiday.webp" width="1420" height="1886" alt="AutoScooper 12 节日客厅家居场景 3D 视觉" loading="lazy" />
+          </div>
+        </article>
+
+        <!-- 3-Column 4:5 Showcase Grid -->
+        <div class="bento-grid bento-grid-3">
+          <article class="bento-card">
+            <div role="button" tabindex="0" aria-haspopup="dialog"
+              class="media-stage bento-media bento-media-portrait open-drawer-btn"
+              data-project="case-02"
+              data-slot="WORK-02-MEDIA"
+              data-spec="4:5 · 7月第二周社媒对比视觉"
+              style="cursor: pointer;"
+            >
+              <img src="assets/previews/work-july2-1.webp" width="960" height="1192" alt="7月第二周社媒 Before & After 主题视觉" loading="lazy" />
+            </div>
+            <div class="bento-caption">
+              <div>
+                <h3 class="bento-title" data-slot="WORK-02-TITLE" data-spec="作品标题" data-i18n="work2Title">清洁方式对比</h3>
+                <p class="bento-meta" data-slot="WORK-02-META" data-spec="类别 · 工具" data-i18n="work2Meta">对比海报系列 · 7 月</p>
+              </div>
+              <button type="button" class="icon-circle-btn open-drawer-btn" data-project="case-02" aria-label="Open Work 02 details">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div role="button" tabindex="0" aria-haspopup="dialog"
+              class="media-stage bento-media bento-media-portrait open-drawer-btn"
+              data-project="case-03"
+              data-slot="WORK-03-MEDIA"
+              data-spec="4:5 · 10月社媒系列 4"
+              style="cursor: pointer;"
+            >
+              <img src="assets/previews/work-oct4-1.webp" width="960" height="1200" alt="10月社媒系列 4 Confession 封面" loading="lazy" />
+            </div>
+            <div class="bento-caption">
+              <div>
+                <h3 class="bento-title" data-slot="WORK-03-TITLE" data-spec="作品标题" data-i18n="work3Title">Confession</h3>
+                <p class="bento-meta" data-slot="WORK-03-META" data-spec="类别 · 工具" data-i18n="work3Meta">社媒轮播 · 10 月 · 8 张</p>
+              </div>
+              <button type="button" class="icon-circle-btn open-drawer-btn" data-project="case-03" aria-label="Open Work 03 details">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card">
+            <div role="button" tabindex="0" aria-haspopup="dialog"
+              class="media-stage bento-media bento-media-portrait open-drawer-btn"
+              data-project="case-04"
+              data-slot="WORK-04-MEDIA"
+              data-spec="4:5 · 7月社媒系列封面页"
+              style="cursor: pointer;"
+            >
+              <img src="assets/previews/work-july-cover.webp" width="960" height="1192" alt="7月社媒系列封面页" loading="lazy" />
+            </div>
+            <div class="bento-caption">
+              <div>
+                <h3 class="bento-title" data-slot="WORK-04-TITLE" data-spec="作品标题" data-i18n="work4Title">夏日养猫误区</h3>
+                <p class="bento-meta" data-slot="WORK-04-META" data-spec="类别 · 工具" data-i18n="work4Meta">科普轮播 · 7 月</p>
+              </div>
+              <button type="button" class="icon-circle-btn open-drawer-btn" data-project="case-04" aria-label="Open Work 04 details">
+                <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2B: AMAZON LISTING & A+ SUITES (Surface Gray #F5F5F7) -->
+    <section class="section-surface amazon-section" id="amazon-suites" data-section="amazon">
+      <div class="wrap">
+        <div class="amazon-header">
+          <div>
+            <div class="chapter" aria-hidden="true"><span>02</span><i></i><span>Marketplace</span></div>
+          <h2 class="section-title" data-slot="AMZ-TITLE" data-spec="板块标题" data-i18n="amzTitle">亚马逊套图与 A+</h2>
+            <p class="section-subtitle" data-slot="AMZ-DESC" data-spec="一句话说明" data-i18n="amzDesc">从智能宠物用品到数码配件，为亚马逊和沃尔玛设计产品主图、功能图与详情页。</p>
+          </div>
+          <div class="suite-tabs" role="tablist" aria-label="Amazon Suites" id="suite-tabs">
+            <button type="button" class="suite-tab is-active" role="tab" aria-selected="true" data-suite="s1" data-i18n="suiteTab1">AS12 双配色</button>
+            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="s2" data-i18n="suiteTab2">AS12 安全</button>
+            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="s3" data-i18n="suiteTab3">AS12 全灰</button>
+            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="s4" data-i18n="suiteTab4">AS11 德国</button>
+            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="s5" data-i18n="suiteTab5">AS11 极简</button>
+            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="s6" data-i18n="suiteTab6">S17 手表</button>
+            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="s7" data-i18n="suiteTab7">三星充电线</button>
+            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="s8" data-i18n="suiteTab8">佳明二合一</button>
+            <button type="button" class="suite-tab" role="tab" aria-selected="false" data-suite="s9" data-i18n="suiteTab9">冰箱置物架</button>
+          </div>
+        </div>
+
+        <div class="suite-stage" id="suite-stage" role="tabpanel" aria-labelledby="suite-meta-title">
+          <div class="suite-meta-bar">
+            <span class="suite-meta-title" id="suite-meta-title">AS12 全灰主图系列 (Mimfam)</span>
+            <span class="suite-meta-spec" id="suite-meta-spec">2000×2000 主图与卖点附图 · 透视结构拆解</span>
+          </div>
+
+          <div class="suite-aplus-wrap" id="suite-aplus-wrap" hidden>
+            <button type="button" class="suite-img-btn suite-aplus-btn" id="suite-aplus-btn" aria-label="Zoom A+ banner">
+              <img id="suite-aplus-img" alt="Amazon A+ Banner" />
+            </button>
+          </div>
+
+          <div class="suite-gallery" id="suite-gallery"></div>
+          <div class="suite-subhead" id="suite-aplus-subhead" hidden>A+ 详情模块 · A+ CONTENT</div>
+          <div class="suite-aplus-grid" id="suite-aplus-grid" hidden></div>
+        </div>
+
+        <div class="amazon-video-block">
+          <div class="suite-meta-bar">
+            <span class="suite-meta-title" data-i18n="amzVidTitle">手表充电线 · 产品动画</span>
+            <span class="suite-meta-spec" data-i18n="amzVidSpec">16:9 · 00:30 · Cinema 4D 产品结构与材质表现</span>
+          </div>
+          <div class="amazon-video-frame">
+            <video controls muted loop playsinline preload="metadata">
+              <source src="assets/amazon/watch-cable-c4d.mp4" type="video/mp4" />
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2C: DTC STOREFRONT & VIDEO CAMPAIGNS -->
+    <section class="section-dark dtc-section" id="dtc-storefront" data-section="dtc">
+      <div class="wrap">
+        <div class="section-header-dark">
+          <div class="chapter" aria-hidden="true"><span>03</span><i></i><span>Direct to consumer</span></div>
+          <h2 class="section-title" data-slot="DTC-TITLE" data-spec="板块标题" data-i18n="dtcTitle">独立站视觉与动态设计</h2>
+          <p class="section-subtitle" data-slot="DTC-DESC" data-spec="一句话概述" data-i18n="dtcDesc">围绕圣诞季和黑色星期五，把同一场促销延展到首页视频、横幅和邮件。</p>
+        </div>
+
+        <!-- 2-Column Motion Video Stage -->
+        <nav class="dtc-jumps" aria-label="独立站分类 / Storefront categories"><a href="#films"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM7 5v14M17 5v14M3 10h4m10 0h4M3 14h4m10 0h4"/></svg><span lang="zh">短片</span><span lang="en">Films</span></a><a href="#banners"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM7 9h4M7 12h7"/></svg><span lang="zh">横幅</span><span lang="en">Banners</span></a><a href="#email-art"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 17l5-5 3 3 5-6 5 6M9 8a1 1 0 1 0-2 0 1 1 0 0 0 2 0Z"/></svg><span lang="zh">邮件配图</span><span lang="en">Email art</span></a><a href="#mat"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg><span lang="zh">三防垫</span><span lang="en">Mats</span></a><a href="#interiors"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 3 7v10l9 5 9-5V7L12 2ZM3 7l9 5 9-5m-9 5v10"/></svg><span lang="zh">家居场景</span><span lang="en">Interiors</span></a><a href="#edm"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg><span lang="zh">邮件长图</span><span lang="en">Emails</span></a></nav>
+        <div class="dtc-video-grid" id="films">
+          <article class="dtc-video-card">
+            <div class="dtc-video-frame">
+              <video controls muted loop playsinline preload="metadata">
+                <source src="assets/dtc/video-xmas.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="bento-caption">
+              <div>
+                <h3 class="bento-title" data-i18n="dtcVid1Title">圣诞季</h3>
+                <p class="bento-meta" data-i18n="dtcVid1Meta">首页短片 · C4D / After Effects</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="dtc-video-card">
+            <div class="dtc-video-frame">
+              <video controls muted loop playsinline preload="metadata">
+                <source src="assets/dtc/video-bf.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="bento-caption">
+              <div>
+                <h3 class="bento-title" data-i18n="dtcVid2Title">黑色星期五</h3>
+                <p class="bento-meta" data-i18n="dtcVid2Meta">促销短片 · 剪辑与渲染</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- 21:9 Wide DTC Hero Banners -->
+        <div class="dtc-subhead" id="banners"><h3 class="dtc-subhead-title"><span lang="zh">圣诞季首页横幅</span><span lang="en">Christmas banners</span></h3><span class="dtc-subhead-spec">21:9</span></div><div class="dtc-banners">
+          <button type="button" class="dtc-banner-btn" data-zoom-src="assets/dtc/xmas-banner-1.jpg" data-zoom-title-zh="独立站圣诞主视觉横幅 I" data-zoom-title-en="DTC Christmas Hero Banner I" data-zoom-spec="3168×1344 · 独立站首屏 Banner">
+            <img src="assets/previews/dtc-xmas-banner-1.webp" width="2200" height="933" alt="Merry Clean Jolly Deals 独立站圣诞横幅" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-banner-btn" data-zoom-src="assets/dtc/xmas-banner-2.jpg" data-zoom-title-zh="独立站圣诞主视觉横幅 II" data-zoom-title-en="DTC Christmas Hero Banner II" data-zoom-spec="3168×1344 · 独立站首屏 Banner">
+            <img src="assets/previews/dtc-xmas-banner-2.webp" width="2200" height="933" alt="Purr-fect Gift Festive Deals 独立站圣诞横幅" loading="lazy" />
+          </button>
+        </div>
+
+        <!-- 3x2 EDM Email Visuals Gallery (All 6 images from 独立站-邮件配图) -->
+        <div class="dtc-subhead" id="email-art"><h3 class="dtc-subhead-title"><span lang="zh">邮件配图</span><span lang="en">Email artwork</span></h3><span class="dtc-subhead-spec">1792 × 2400</span></div><div class="dtc-lifestyle-grid">
+          <button type="button" class="dtc-card-btn" data-zoom-src="assets/previews/dtc-edm-1.webp" data-zoom-title-zh="独立站邮件配图 #01" data-zoom-title-en="DTC Email Visual #01" data-zoom-spec="1792×2400 · 独立站邮件营销配图">
+            <img src="assets/previews/dtc-edm-1.webp" width="960" height="1286" alt="独立站邮件配图 1" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn" data-zoom-src="assets/previews/dtc-edm-2.webp" data-zoom-title-zh="独立站邮件配图 #02" data-zoom-title-en="DTC Email Visual #02" data-zoom-spec="1792×2400 · 独立站邮件营销配图">
+            <img src="assets/previews/dtc-edm-2.webp" width="960" height="1286" alt="独立站邮件配图 2" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn" data-zoom-src="assets/previews/dtc-edm-3.webp" data-zoom-title-zh="独立站邮件配图 #03" data-zoom-title-en="DTC Email Visual #03" data-zoom-spec="1792×2400 · 独立站邮件营销配图">
+            <img src="assets/previews/dtc-edm-3.webp" width="960" height="1286" alt="独立站邮件配图 3" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn" data-zoom-src="assets/previews/dtc-edm-4.webp" data-zoom-title-zh="独立站邮件配图 #04" data-zoom-title-en="DTC Email Visual #04" data-zoom-spec="1792×2400 · 独立站邮件营销配图">
+            <img src="assets/previews/dtc-edm-4.webp" width="960" height="1286" alt="独立站邮件配图 4" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn" data-zoom-src="assets/previews/dtc-edm-5.webp" data-zoom-title-zh="独立站邮件配图 #05" data-zoom-title-en="DTC Email Visual #05" data-zoom-spec="1792×2400 · 独立站邮件营销配图">
+            <img src="assets/previews/dtc-edm-5.webp" width="960" height="1286" alt="独立站邮件配图 5" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn" data-zoom-src="assets/previews/dtc-edm-6.webp" data-zoom-title-zh="独立站邮件配图 #06" data-zoom-title-en="DTC Email Visual #06" data-zoom-spec="1792×2400 · 独立站邮件营销配图">
+            <img src="assets/previews/dtc-edm-6.webp" width="960" height="1286" alt="独立站邮件配图 6" loading="lazy" />
+          </button>
+        </div>
+
+        <!-- 独立站三防垫套图 (6张 3:4) -->
+        <div class="dtc-subhead" id="mat">
+          <h3 class="dtc-subhead-title" data-i18n="dtcMatTitle">三防垫产品套图</h3>
+          <span class="dtc-subhead-spec">1792 × 2400</span>
+        </div>
+        <div class="dtc-lifestyle-grid">
+          <button type="button" class="dtc-card-btn dtc-card-rounded" data-zoom-src="assets/dtc/mat/1.jpg" data-zoom-title-zh="独立站三防垫套图 #01" data-zoom-title-en="DTC 3-Proof Mat Suite #01" data-zoom-spec="1792×2400 · 独立站产品套图">
+            <img src="assets/dtc/mat/1.jpg" alt="独立站三防垫套图 1" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded" data-zoom-src="assets/dtc/mat/2.jpg" data-zoom-title-zh="独立站三防垫套图 #02" data-zoom-title-en="DTC 3-Proof Mat Suite #02" data-zoom-spec="1792×2400 · 独立站产品套图">
+            <img src="assets/dtc/mat/2.jpg" alt="独立站三防垫套图 2" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded" data-zoom-src="assets/dtc/mat/3.jpg" data-zoom-title-zh="独立站三防垫套图 #03" data-zoom-title-en="DTC 3-Proof Mat Suite #03" data-zoom-spec="1792×2400 · 独立站产品套图">
+            <img src="assets/dtc/mat/3.jpg" alt="独立站三防垫套图 3" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded" data-zoom-src="assets/dtc/mat/4.jpg" data-zoom-title-zh="独立站三防垫套图 #04" data-zoom-title-en="DTC 3-Proof Mat Suite #04" data-zoom-spec="1792×2400 · 独立站产品套图">
+            <img src="assets/dtc/mat/4.jpg" alt="独立站三防垫套图 4" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded" data-zoom-src="assets/dtc/mat/5.jpg" data-zoom-title-zh="独立站三防垫套图 #05" data-zoom-title-en="DTC 3-Proof Mat Suite #05" data-zoom-spec="1792×2400 · 独立站产品套图">
+            <img src="assets/dtc/mat/5.jpg" alt="独立站三防垫套图 5" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded" data-zoom-src="assets/dtc/mat/6.jpg" data-zoom-title-zh="独立站三防垫套图 #06" data-zoom-title-en="DTC 3-Proof Mat Suite #06" data-zoom-spec="1792×2400 · 独立站产品套图">
+            <img src="assets/dtc/mat/6.jpg" alt="独立站三防垫套图 6" loading="lazy" />
+          </button>
+        </div>
+
+        <!-- AS11 场景图片素材 (9张 4:5) -->
+        <div class="dtc-subhead" id="interiors">
+          <h3 class="dtc-subhead-title" data-i18n="dtcAs11Title">AS11 家居场景</h3>
+          <span class="dtc-subhead-spec">1856 × 2304</span>
+        </div>
+        <div class="dtc-as11-grid">
+          <button type="button" class="dtc-card-btn dtc-card-rounded dtc-card-45" data-zoom-src="assets/dtc/as11-scenes/1.jpg" data-zoom-title-zh="AS11 家居场景 #01" data-zoom-title-en="AS11 Lifestyle Scene #01" data-zoom-spec="1856×2304 · AS11 场景素材">
+            <img src="assets/dtc/as11-scenes/1.jpg" alt="AS11 场景素材 1" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded dtc-card-45" data-zoom-src="assets/dtc/as11-scenes/2.jpg" data-zoom-title-zh="AS11 家居场景 #02" data-zoom-title-en="AS11 Lifestyle Scene #02" data-zoom-spec="1856×2304 · AS11 场景素材">
+            <img src="assets/dtc/as11-scenes/2.jpg" alt="AS11 场景素材 2" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded dtc-card-45" data-zoom-src="assets/dtc/as11-scenes/3.jpg" data-zoom-title-zh="AS11 家居场景 #03" data-zoom-title-en="AS11 Lifestyle Scene #03" data-zoom-spec="1856×2304 · AS11 场景素材">
+            <img src="assets/dtc/as11-scenes/3.jpg" alt="AS11 场景素材 3" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded dtc-card-45" data-zoom-src="assets/dtc/as11-scenes/4.jpg" data-zoom-title-zh="AS11 家居场景 #04" data-zoom-title-en="AS11 Lifestyle Scene #04" data-zoom-spec="1856×2304 · AS11 场景素材">
+            <img src="assets/dtc/as11-scenes/4.jpg" alt="AS11 场景素材 4" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded dtc-card-45" data-zoom-src="assets/dtc/as11-scenes/5.jpg" data-zoom-title-zh="AS11 家居场景 #05" data-zoom-title-en="AS11 Lifestyle Scene #05" data-zoom-spec="1856×2304 · AS11 场景素材">
+            <img src="assets/dtc/as11-scenes/5.jpg" alt="AS11 场景素材 5" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded dtc-card-45" data-zoom-src="assets/dtc/as11-scenes/6.jpg" data-zoom-title-zh="AS11 家居场景 #06" data-zoom-title-en="AS11 Lifestyle Scene #06" data-zoom-spec="1856×2304 · AS11 场景素材">
+            <img src="assets/dtc/as11-scenes/6.jpg" alt="AS11 场景素材 6" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded dtc-card-45" data-zoom-src="assets/dtc/as11-scenes/7.jpg" data-zoom-title-zh="AS11 家居场景 #07" data-zoom-title-en="AS11 Lifestyle Scene #07" data-zoom-spec="1856×2304 · AS11 场景素材">
+            <img src="assets/dtc/as11-scenes/7.jpg" alt="AS11 场景素材 7" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded dtc-card-45" data-zoom-src="assets/dtc/as11-scenes/8.jpg" data-zoom-title-zh="AS11 家居场景 #08" data-zoom-title-en="AS11 Lifestyle Scene #08" data-zoom-spec="1856×2304 · AS11 场景素材">
+            <img src="assets/dtc/as11-scenes/8.jpg" alt="AS11 场景素材 8" loading="lazy" />
+          </button>
+          <button type="button" class="dtc-card-btn dtc-card-rounded dtc-card-45" data-zoom-src="assets/dtc/as11-scenes/9.jpg" data-zoom-title-zh="AS11 家居场景 #09" data-zoom-title-en="AS11 Lifestyle Scene #09" data-zoom-spec="1856×2304 · AS11 场景素材">
+            <img src="assets/dtc/as11-scenes/9.jpg" alt="AS11 场景素材 9" loading="lazy" />
+          </button>
+        </div>
+
+        <!-- Long-form email reader -->
+        <div class="dtc-subhead edm-heading" id="edm">
+          <h3 class="dtc-subhead-title" data-i18n="dtcEdmLongTitle">EDM 邮件设计</h3>
+          <span class="edm-hint" data-i18n="dtcEdmLongSpec">上下滚动或拖动长图</span>
+          <button type="button" class="edm-link" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4.8 4.8 0 0 0 6.8 0l3-3a4.8 4.8 0 0 0-6.8-6.8l-1.5 1.5M14 10a4.8 4.8 0 0 0-6.8 0l-3 3a4.8 4.8 0 0 0 6.8 6.8l1.5-1.5"/></svg>
+            <span data-i18n="edmSync">同步滚动</span>
+            <i aria-hidden="true"></i>
+          </button>
+        </div>
+        <div class="dtc-edm-long-grid">
+          <article class="dtc-edm-scroll-card">
+            <div class="dtc-edm-scroll-bar">
+              <h4 id="edm-promo">SAVE 10%</h4>
+              <span class="edm-kind" data-i18n="dtcEdm1Label">促销邮件</span>
+              <input class="edm-range" type="range" min="0" max="100" value="0" step="0.1" aria-label="SAVE 10% 阅读进度 / Progress" />
+              <span class="edm-percent" aria-hidden="true">0%</span>
+              <button type="button" class="dtc-edm-zoom-pill" aria-haspopup="dialog" aria-label="展开 SAVE 10% / Expand">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+              </button>
+            </div>
+            <div class="dtc-edm-scroll-viewport" tabindex="0" role="region" aria-labelledby="edm-promo">
+              <img src="assets/dtc/edm-long-1.jpg" width="1200" height="6361" alt="Cleaner Litter Care 10% Off" draggable="false" loading="lazy" />
+            </div>
+          </article>
+          <article class="dtc-edm-scroll-card">
+            <div class="dtc-edm-scroll-bar">
+              <h4 id="edm-story">Dear Human</h4>
+              <span class="edm-kind" data-i18n="dtcEdm2Label">故事邮件</span>
+              <input class="edm-range" type="range" min="0" max="100" value="0" step="0.1" aria-label="Dear Human 阅读进度 / Progress" />
+              <span class="edm-percent" aria-hidden="true">0%</span>
+              <button type="button" class="dtc-edm-zoom-pill" aria-haspopup="dialog" aria-label="展开 Dear Human / Expand">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></svg>
+              </button>
+            </div>
+            <div class="dtc-edm-scroll-viewport" tabindex="0" role="region" aria-labelledby="edm-story">
+              <img src="assets/dtc/edm-long-2.jpg" width="1200" height="3606" alt="Dear Human AutoScooper" draggable="false" loading="lazy" />
+            </div>
+          </article>
+        </div>
+        <dialog class="edm-reader" aria-labelledby="edm-reader-name">
+          <div class="dtc-edm-scroll-bar">
+            <h4 id="edm-reader-name"></h4>
+            <span class="edm-kind"></span>
+            <input class="edm-range" type="range" min="0" max="100" step="0.1" value="0" aria-label="阅读进度 / Progress" />
+            <span class="edm-percent" aria-hidden="true">0%</span>
+            <button type="button" class="edm-close" aria-label="关闭 / Close">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+            </button>
+          </div>
+          <div class="dtc-edm-scroll-viewport" tabindex="0" role="region" aria-labelledby="edm-reader-name" autofocus>
+            <img alt="" draggable="false" />
+          </div>
+          <div class="edm-overview" aria-hidden="true">
+            <div class="edm-map"><img alt="" draggable="false" /><span></span></div>
+          </div>
+        </dialog>
+      </div>
+    </section>
+
+    <!-- Project index -->
+    <section class="section-light index-section" id="index" data-section="index" aria-labelledby="index-title">
+      <div class="wrap index-layout" data-layout="list">
+        <div class="index-header">
+          <div class="index-mast">
+            <div class="chapter" aria-hidden="true"><span>04</span><i></i><span>Project index</span></div>
+            <h2 class="section-title" id="index-title" data-slot="INDEX-TITLE" data-spec="板块标题" data-i18n="indexTitle">项目索引</h2>
+          </div>
+          <div class="index-views" role="group" aria-label="显示方式 / View">
+            <button type="button" data-view="list" aria-controls="index-list" aria-pressed="true">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 4h2m3 0h11M2 10h2m3 0h11M2 16h2m3 0h11"/></svg><span data-i18n="idxList">列表</span>
+            </button>
+            <button type="button" data-view="grid" aria-controls="index-list" aria-pressed="false">
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2.5 2.5H8V8H2.5zM12 2.5h5.5V8H12zM2.5 12H8v5.5H2.5zM12 12h5.5v5.5H12z"/></svg><span data-i18n="idxGrid">图览</span>
+            </button>
+          </div>
+        </div>
+        <ol id="index-list" class="index-list">
+            <li>
+              <button type="button" class="index-row" data-entry="interior" data-img="assets/work/as12-dual.jpg" aria-haspopup="dialog" aria-labelledby="entry-01 entry-role-01">
+                <span class="idx-no" aria-hidden="true">01</span>
+                <span class="idx-thumb"><img loading="lazy" src="assets/index-2026/interior.webp" alt="" /></span>
+                <span class="idx-description">
+                  <span id="entry-01" class="idx-name" data-slot="IDX-01" data-spec="项目名称" data-i18n="idx1Name">暖光客厅</span>
+                  <span id="entry-role-01" class="idx-role" data-i18n="idx1Role">AutoScooper 12 · 空间渲染</span>
+                </span>
+                <span class="idx-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="index-row" data-entry="studio" data-img="assets/work/as12-front.png" aria-haspopup="dialog" aria-labelledby="entry-02 entry-role-02">
+                <span class="idx-no" aria-hidden="true">02</span>
+                <span class="idx-thumb"><img loading="lazy" src="assets/index-2026/studio.webp" alt="" /></span>
+                <span class="idx-description">
+                  <span id="entry-02" class="idx-name" data-slot="IDX-02" data-spec="项目名称" data-i18n="idx2Name">白底产品精修</span>
+                  <span id="entry-role-02" class="idx-role" data-i18n="idx2Role">AutoScooper 12 · 棚拍渲染</span>
+                </span>
+                <span class="idx-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="index-row" data-entry="package" data-img="assets/work/popolitter-3d.jpg" aria-haspopup="dialog" aria-labelledby="entry-03 entry-role-03">
+                <span class="idx-no" aria-hidden="true">03</span>
+                <span class="idx-thumb"><img loading="lazy" src="assets/index-2026/package.webp" alt="" /></span>
+                <span class="idx-description">
+                  <span id="entry-03" class="idx-name" data-slot="IDX-03" data-spec="项目名称" data-i18n="idx3Name">微缩世界</span>
+                  <span id="entry-role-03" class="idx-role" data-i18n="idx3Role">PoPoLitter · 包装与三维合成</span>
+                </span>
+                <span class="idx-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="index-row" data-entry="social" data-img="assets/work/as12-confession.jpg" aria-haspopup="dialog" aria-labelledby="entry-04 entry-role-04">
+                <span class="idx-no" aria-hidden="true">04</span>
+                <span class="idx-thumb"><img loading="lazy" src="assets/index-2026/social.webp" alt="" /></span>
+                <span class="idx-description">
+                  <span id="entry-04" class="idx-name" data-slot="IDX-04" data-spec="项目名称" data-i18n="idx4Name">Confession</span>
+                  <span id="entry-role-04" class="idx-role" data-i18n="idx4Role">PETPIVOT · 社媒轮播设计</span>
+                </span>
+                <span class="idx-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="index-row" data-entry="holiday" data-img="assets/work/as12-holiday.jpg" aria-haspopup="dialog" aria-labelledby="entry-05 entry-role-05">
+                <span class="idx-no" aria-hidden="true">05</span>
+                <span class="idx-thumb"><img loading="lazy" src="assets/index-2026/holiday.webp" alt="" /></span>
+                <span class="idx-description">
+                  <span id="entry-05" class="idx-name" data-slot="IDX-05" data-spec="项目名称" data-i18n="idx5Name">圣诞客厅</span>
+                  <span id="entry-role-05" class="idx-role" data-i18n="idx5Role">PETPIVOT · 节日场景合成</span>
+                </span>
+                <span class="idx-arrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+              </button>
+            </li>
+        </ol>
+        <button type="button" id="index-preview" aria-haspopup="dialog" aria-labelledby="entry-01 entry-role-01" data-slot="INDEX-PREVIEW" data-spec="项目预览">
+          <img src="assets/index-2026/interior.webp" loading="lazy" class="is-current" alt="" />
+          <span class="idx-open" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M6 5h13v13"/></svg></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SECTION 4: EXPERIENCE -->
+    <section class="section-surface specs-section" id="capabilities" data-section="capabilities">
+      <div class="wrap specs-grid">
+        <div class="specs-intro">
+          <div class="chapter" aria-hidden="true"><span>05</span><i></i><span>Experience</span></div>
+          <h2 class="section-title" data-slot="CAP-TITLE" data-spec="板块标题" data-i18n="specsTitle">履历与技能</h2>
+          <p class="section-subtitle" data-slot="CAP-DESC" data-spec="简要概述" data-i18n="specsDesc">深耕跨境电商与消费电子 / 智能硬件视觉领域 4 年，擅长将 3D 建模渲染、动态视频与商业排版系统结合，打造高转化、强品牌感的产品视觉方案。</p>
+        </div>
+
+        <div class="specs-table" data-slot="CAP-MATRIX" data-spec="个人真实履历矩阵">
+          <div class="specs-row">
+            <div class="specs-label"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3M3 11q9 5 18 0M12 12v3"/></svg><span data-i18n="specExpLabel">工作经历</span></div>
+            <div class="specs-value" data-i18n-html="specExpVal"><div class="job"><strong>深圳谷子科技有限公司</strong><span>2026 – PRESENT</span><small>高级电商视觉与品牌设计 · 主导 AS12 / AS11 智能猫砂盆亚马逊旗舰 A+ 系统、PetPivot 独立站白灰 UI、圣诞季官网 Banner、otoging 品牌故事、MitoX 信息图及 AIGC 社媒创意落地。</small></div><div class="job"><strong>深圳市火星码头科技有限公司</strong><span>2025.02 – 2026.04</span><small>视觉动态设计 · CCD 相机 / 儿童手表 / 包装 · 负责全线产品 3D 建模渲染与亚马逊套图设计，主导产品外形 CMF 配色、4K 数码相机包装盒结构视觉，以及 AmazingOcean / EETNL 品牌礼品卡设计。</small></div><div class="job"><strong>深圳市原点科技有限公司</strong><span>2022.05 – 2024.02</span><small>跨境美工设计 · 3C 数码 / 车载应急电源 / 家居 · 负责 JumpBolt 车载充气应急电源、三星 / Fitbit 磁吸无线充、Honeystar 磁吸调料架等产品建模渲染、亚马逊店铺套图、站内广告图及 3D 渲染动画视频广告。</small></div></div>
+          </div>
+          <div class="specs-row">
+            <div class="specs-label"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5Zm4 2v6q6 5 12 0v-6M22 9v7"/></svg><span data-i18n="specEduLabel">教育背景</span></div>
+            <div class="specs-value" data-i18n-html="specEduVal"><div class="job"><strong>河源职业技术学院</strong><span>2019.09 – 2022.06</span><small>工业设计专业</small></div></div>
+          </div>
+          <div class="specs-row">
+            <div class="specs-label"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span data-i18n="specSoftLabel">软件工具</span></div>
+            <div class="specs-value" data-i18n="specSoftVal">Cinema 4D · KeyShot · Photoshop · Illustrator · After Effects · Premiere Pro</div>
+          </div>
+          <div class="specs-row">
+            <div class="specs-label"><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg><span data-i18n="specScopeLabel">擅长领域</span></div>
+            <div class="specs-value" data-i18n="specScopeVal">三维建模与渲染、产品配色、包装与礼品卡、电商套图和视频广告</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: EDITORIAL ABOUT & PORTRAIT SPLIT (Pure White) -->
+    <section class="section-light about-section" id="about" data-section="about" data-moment="word-highlight">
+      <div class="wrap about-grid">
+        <div
+          class="media-stage portrait-stage"
+          data-slot="ABOUT-PORTRAIT"
+          data-spec="3:4 · 个人形象照留位（当前展示代表作精修图，可随时替换为个人照）"
+        >
+          <img src="assets/dtc/lifestyle-2.jpg" width="764" height="1024" alt="暖光客厅中的猫与产品" loading="lazy" />
+        </div>
+
+        <div class="about-content"><div class="chapter" aria-hidden="true"><span>06</span><i></i><span>About me</span></div>
+          <h2 class="section-title mo-wh__text" data-slot="ABOUT-TITLE" data-spec="个人介绍"><span lang="zh">从工业设计到三维视觉</span><span lang="en">From industrial design to 3D imagery</span></h2>
+          <div class="about-body" data-slot="ABOUT-BIO" data-spec="中英双语简介" data-i18n-html="aboutBio"><p>我是徐浩轩，毕业于河源职业技术学院工业设计专业。做产品图时，我会先想两件事。它放在家里有多大？人会怎么用它？</p><p>有时，沙发扶手就能交代尺寸，一束侧光就能让人看清材质。这也是我喜欢搭建三维场景的原因。</p><p>工作之外，我喜欢摄影、电影、音乐、游戏和美食。</p></div>
+          <div class="availability-pill" data-slot="ABOUT-STATUS" data-spec="当前坐标与状态">
+            <svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0ZM14.5 10a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Z"/></svg>
+            <span data-i18n="aboutStatus">中国 · 广东深圳</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CLOSING INVITATION & FOOTER (Surface Gray) -->
+    <section class="section-surface contact-section" id="contact" data-section="contact">
+      <div class="wrap contact-inner">
+        <h2 class="contact-headline" data-slot="CONTACT-TITLE" data-spec="结尾邀约语" data-i18n="contactTitle">
+          期待一起打造打动人心的视觉作品。
+        </h2>
+        <div class="contact-actions">
+          <button
+            type="button"
+            class="email-copy-btn"
+            id="email-copy-btn"
+            data-email="xuhaoxuan@design.example"
+            data-slot="CONTACT-EMAIL"
+            data-spec="待替换为你的真实邮箱或微信号"
+          >
+            <span class="email-text">xuhaoxuan@design.example</span>
+            <span class="copy-badge" id="copy-badge" data-i18n="copyLabel">复制</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-copy" data-slot="FOOTER-COPY" data-spec="版权信息" data-i18n="footerCopy">© 2026 徐浩轩   Xu Haoxuan</p>
+      <div class="footer-links" data-slot="FOOTER-LINKS" data-spec="导航">
+        <a href="#top" class="top-link"><span data-i18n="backToTop">返回顶部</span><svg class="ui-icon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21V3m-7 7 7-7 7 7"/></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case gallery -->
+  <dialog class="case-drawer" id="case-drawer" aria-labelledby="drawer-title" aria-describedby="drawer-lead">
+    <header class="gallery-head">
+      <div class="gallery-mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3.2" aria-hidden="true"><path d="M12 0v24M0 12h24M3.51 3.51l16.98 16.98M3.51 20.49 20.49 3.51"/></svg>
+        <span id="drawer-tag"></span>
+      </div>
+      <button type="button" class="gallery-icon" id="drawer-close" autofocus aria-label="关闭 / Close">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>
+      </button>
+    </header>
+    <button type="button" class="gallery-stage" id="gallery-stage" aria-pressed="false" aria-label="放大作品 / Enlarge image">
+      <img id="drawer-visual-img" draggable="false" alt="" />
+      <span class="gallery-expand" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M4 15v5h5M20 15v5h-5"/></svg>
+      </span>
+    </button>
+    <div class="gallery-copy">
+      <h2 id="drawer-title"></h2>
+      <p id="gallery-subtitle"></p>
+      <p id="drawer-lead"></p>
+    </div>
+    <div class="gallery-series" id="drawer-derivatives">
+      <div class="gallery-legend">
+        <span data-i18n="drawerDerivTitle">系列作品</span>
+        <output id="gallery-counter"></output>
+      </div>
+      <div id="drawer-deriv-grid"></div>
+    </div>
+    <div class="gallery-foot">
+      <span id="gallery-label" aria-live="polite" aria-atomic="true"></span>
+      <button type="button" class="gallery-icon" id="gallery-prev" aria-label="上一张 / Previous">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8-8-8 8 8 8"/></svg>
+      </button>
+      <button type="button" class="gallery-icon" id="gallery-next" aria-label="下一张 / Next">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg>
+      </button>
+    </div>
+  </dialog>
+
+
+
+  <script src="app.js"></script>
+  <script type="module">
+    if (location.protocol !== "file:") {
+      import("./assets/motion/motion.js");
+      import("./assets/moments/moments.js");
+    } else document.documentElement.classList.add("m-enter-done");
+  </script>
+</body>
+</html>
